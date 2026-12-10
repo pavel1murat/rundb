@@ -1,6 +1,7 @@
 # -*- mode:tcl -*-
 #------------------------------------------------------------------------------
-# back to KPP_reco v1_2 for the CRVTime (cid=304)
+# to KPP_reco v1_4 for the CRVTime (cid=304)
+# +100: nearestMatch: false: for the runs which don't have calibrations
 #------------------------------------------------------------------------------
 # services.DbService : @local::DbEmpty
 services.DbService : {

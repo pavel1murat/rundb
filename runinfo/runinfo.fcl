@@ -130,5 +130,18 @@ runinfo : [
                cfo_rate     : 10000.0       # CFO HB rate, Hz
                trigger_rate : 440.0         # rate to disk, Hz, approx
                ew_length    : 100.0e-6      # event window, sec
+           },
+           {
+               run_range    : [ 126145, 126145 ]
+               run_number   : 126145
+               nevents      :  27957432    # events on disk (approx)
+               max_ewtag    : 525126642     # total number of events on input ???
+               n_subruns    : 5252          # number of subruns
+               duration     : "14:37:39"    # 
+               run_type     : 2             # "cosmics"
+               event_mode   : 1             # ran in offspill mode
+               cfo_rate     : 10000.0       # CFO HB rate, Hz
+               trigger_rate : 532.0         # rate to disk, Hz, approx
+               ew_length    : 100.0e-6      # event window, sec
            }
           ]
