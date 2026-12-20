@@ -13,9 +13,9 @@ services.DbService : {
 
 
     textFile : [
-                "rundb/TrkPreampStraw/TrkDelayPanel_run_126285_001.txt"   ## corrected panel 180
-                "rundb/TrkPreampStraw/TrkPreampStraw_cid_329.txt"         ## corrected panel 180
-                #, "rundb/CRVTime/CRVTime_cid_332.txt"                    ## latest from Ralf
+                "rundb/TrkDelayPanel/TrkDelayPanel_run_126285_001.txt"   ## corrected panel 180
+                , "rundb/TrkPreampStraw/TrkPreampStraw_cid_329.txt"      ## corrected panel 180
+                #, "rundb/CRVTime/CRVTime_cid_332.txt"                   ## latest from Ralf
                ]
 }
 #------------------------------------------------------------------------------

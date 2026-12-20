@@ -13,7 +13,7 @@ services.DbService : {
 
 
     textFile : [
-                "rundb/TrkDelayPanel/TrkDelayPanel_run_126295_v001.txt"     ## based on run 125969
+                "rundb/TrkDelayPanel/TrkDelayPanel_run_126295_001.txt"     ## based on run 125969
                ]
 }
 #------------------------------------------------------------------------------
